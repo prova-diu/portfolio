@@ -1,0 +1,37 @@
+baseURL = 'https://prova-diu.github.io/portfolio/'
+languageCode = 'en-us'
+title = 'Anika Tahsin Prova'
+
+[params]
+  author = "Anika Tahsin Prova"
+  description = "Detail-oriented data analytics aspirant with skills in data cleaning, processing, visualization, programming, database management, and software quality assurance."
+  email = "anikatahsindev@gmail.com"
+  phone = "+880 01732154018"
+  github = "prova1021"
+  linkedin = "Anika Tahsin Prova"
+
+[menu]
+  [[menu.main]]
+    name = 'Home'
+    url = '/'
+    weight = 10
+  [[menu.main]]
+    name = 'About'
+    url = '/about'
+    weight = 20
+  [[menu.main]]
+    name = 'Experience'
+    url = '/experience'
+    weight = 30
+  [[menu.main]]
+    name = 'Skills'
+    url = '/skills'
+    weight = 40
+  [[menu.main]]
+    name = 'Education'
+    url = '/education'
+    weight = 50
+  [[menu.main]]
+    name = 'Contact'
+    url = '/contact'
+    weight = 60
